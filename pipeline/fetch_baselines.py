@@ -3,6 +3,7 @@
 - County presidential results 2020 and 2024 (tonmcg/US_County_Level_Election_Results_08-24, MIT license)
 - State turnout denominators: UF Election Lab 2022 and 2026 (VEP)
 - County demographics: USDA ERS education, income, population (includes rural-urban codes)
+- County and state outlines: us-atlas 3.0.1 (ISC license)
 - NBC News national exit polls 2022, 2024, 2026: only the embedded poll data is kept
 
 Files that already exist are skipped unless --refresh (the NBC 2026 poll is
@@ -39,6 +40,8 @@ FILES = {
     "ers_population.csv": f"{ERS}/5499/population-estimates-for-the-united-states-states-and-counties-2020-23.csv?v=51486",
     # towns and townships with their counties, for New England results reported by town
     "census_cousub_2020.txt": "https://www2.census.gov/geo/docs/reference/codes2020/national_cousub2020.txt",
+    # pre-projected county and state outlines, read by build_geo.py
+    "counties-albers-10m.json": "https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/counties-albers-10m.json",
 }
 PAGES = {  # HTML pages parsed later (Wikipedia, CC BY-SA)
     "wp_ballot_measures_2026.html": "https://en.wikipedia.org/api/rest_v1/page/html/2026_United_States_ballot_measures",
